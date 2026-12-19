@@ -217,5 +217,5 @@ from the cndp-device-plugin and cndp pod.
 ## References
 
 1. [Fluent Bit](https://docs.fluentbit.io/manual/)
-1. [Fluent Bit Kubernetes](https://docs.fluentbit.io/manual/installation/kubernetes)
+1. [Fluent Bit Kubernetes](https://docs.fluentbit.io/manual/installation/downloads/kubernetes)
 1. [Elastic](https://www.elastic.co/guide/index.html)
